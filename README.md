@@ -10,8 +10,7 @@ Inspect `*.nomad`, `*.nomad.hcl`, `vault.hcl`, `consul.hcl` and `policy.hcl` fil
 - `vault.hcl` and `*vault*.hcl` server configs (`listener`, `storage`, `seal`, `telemetry`, `ui`, `disable_mlock`, `api_addr`).
 - `policy.hcl` and `*policy*.hcl` Vault ACL policies (`path`, `capabilities`, `denied_parameters`, `allowed_parameters`).
 - `consul.hcl` and `*consul*.hcl` agent and service configs (`acl`, `tls`, `connect`, `service`, `encrypt`, `verify_incoming`, `verify_outgoing`, `ports`).
-- Any matching file via the Command Palette or Explorer context menu (Open in Vault, Consul & Nomad Viewer).
-- Nothing to install, no HashiCorp CLI invoked, no cloud or network calls.
+- Any matching file via the Command Palette or Explorer context menu, with nothing to install and zero cloud or CLI calls.
 
 ## The free part
 

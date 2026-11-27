@@ -62,19 +62,10 @@
             "filenamePattern": "vault.hcl"
           },
           {
-            "filenamePattern": "*vault*.hcl"
-          },
-          {
             "filenamePattern": "consul.hcl"
           },
           {
-            "filenamePattern": "*consul*.hcl"
-          },
-          {
             "filenamePattern": "policy.hcl"
-          },
-          {
-            "filenamePattern": "*policy*.hcl"
           }
         ],
         "priority": "default"
