@@ -1,0 +1,332 @@
+{
+  "name": "zovo-vault-consul-nomad-viewer",
+  "displayName": "Vault, Consul & Nomad Viewer",
+  "description": "Inspect *.nomad, *.nomad.hcl, vault.hcl, consul.hcl and policy.hcl offline in VS Code: Nomad job topology, Vault ACL capability matrix, Consul Connect and TLS hygiene audit.",
+  "version": "0.1.0",
+  "publisher": "zovo",
+  "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#0F172A",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/vault-consul-nomad-viewer-vscode"
+  },
+  "bugs": {
+    "url": "https://github.com/theluckystrike/vault-consul-nomad-viewer-vscode/issues"
+  },
+  "homepage": "https://github.com/theluckystrike/vault-consul-nomad-viewer-vscode#readme",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Other",
+    "Visualization"
+  ],
+  "keywords": [
+    "hashicorp",
+    "vault",
+    "consul",
+    "nomad",
+    "hcl",
+    "acl",
+    "devops",
+    "viewer"
+  ],
+  "main": "./src/extension.js",
+  "activationEvents": [
+    "onUri",
+    "onCustomEditor:zovo-hashiview.viewer"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    },
+    "virtualWorkspaces": true
+  },
+  "contributes": {
+    "customEditors": [
+      {
+        "viewType": "zovo-hashiview.viewer",
+        "displayName": "Vault, Consul & Nomad Viewer",
+        "selector": [
+          {
+            "filenamePattern": "*.nomad"
+          },
+          {
+            "filenamePattern": "*.nomad.hcl"
+          },
+          {
+            "filenamePattern": "vault.hcl"
+          },
+          {
+            "filenamePattern": "*vault*.hcl"
+          },
+          {
+            "filenamePattern": "consul.hcl"
+          },
+          {
+            "filenamePattern": "*consul*.hcl"
+          },
+          {
+            "filenamePattern": "policy.hcl"
+          },
+          {
+            "filenamePattern": "*policy*.hcl"
+          }
+        ],
+        "priority": "default"
+      }
+    ],
+    "commands": [
+      {
+        "command": "zovoHashiview.openWith",
+        "title": "Open in Vault, Consul & Nomad Viewer",
+        "category": "Vault, Consul & Nomad Viewer",
+        "icon": "$(shield)"
+      },
+      {
+        "command": "zovoHashiview.openSample",
+        "title": "Open the Sample Nomad Job",
+        "category": "Vault, Consul & Nomad Viewer"
+      },
+      {
+        "command": "zovoHashiview.openWalkthrough",
+        "title": "Get Started",
+        "category": "Vault, Consul & Nomad Viewer"
+      },
+      {
+        "command": "zovoHashiview.moreViewers",
+        "title": "More free tools by Zovo",
+        "category": "Vault, Consul & Nomad Viewer"
+      },
+      {
+        "command": "zovoHashiview.supportDeveloper",
+        "title": "Support the developer",
+        "category": "Vault, Consul & Nomad Viewer"
+      },
+      {
+        "command": "zovoHashiview.auditHashiConfig",
+        "title": "Audit Vault, Consul & Nomad security (Pro, 1 free try)",
+        "category": "Vault, Consul & Nomad Viewer"
+      },
+      {
+        "command": "zovoHashiview.diffHashiConfigs",
+        "title": "Compare two HashiCorp HCL configs (Pro, 1 free try)",
+        "category": "Vault, Consul & Nomad Viewer"
+      },
+      {
+        "command": "zovoHashiview.exportHashiInventory",
+        "title": "Export Vault, Consul & Nomad inventory (Pro, 1 free try)",
+        "category": "Vault, Consul & Nomad Viewer"
+      },
+      {
+        "command": "zovoHashiview.zovoPro.auditHashiConfig",
+        "title": "Zovo Pro: Audit Vault, Consul & Nomad security"
+      },
+      {
+        "command": "zovoHashiview.zovoPro.diffHashiConfigs",
+        "title": "Zovo Pro: Compare two HashiCorp HCL configs"
+      },
+      {
+        "command": "zovoHashiview.zovoPro.exportHashiInventory",
+        "title": "Zovo Pro: Export Vault, Consul & Nomad inventory"
+      },
+      {
+        "command": "zovoHashiview.zovoTitle.auditHashiConfig",
+        "title": "Zovo Pro: Audit Vault, Consul & Nomad security"
+      },
+      {
+        "command": "zovoHashiview.zovoTitle.diffHashiConfigs",
+        "title": "Zovo Pro: Compare two HashiCorp HCL configs"
+      },
+      {
+        "command": "zovoHashiview.zovoTitle.exportHashiInventory",
+        "title": "Zovo Pro: Export Vault, Consul & Nomad inventory"
+      },
+      {
+        "command": "zovoHashiview.getPro",
+        "title": "Get Zovo Pro (USD 19 once, all Zovo extensions)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoHashiview.payWithPayPal",
+        "title": "Pay for Zovo Pro with PayPal (USD 19, team of 5 USD 59)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoHashiview.unlockWithSponsors",
+        "title": "I already paid: activate with GitHub Sponsors",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoHashiview.enterLicenseKey",
+        "title": "Enter Zovo Pro license key",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoHashiview.removeLicense",
+        "title": "Remove Zovo Pro from this editor",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoHashiview.payByCard",
+        "title": "Pay for Zovo Pro by card (USD 19)",
+        "category": "Zovo Pro"
+      },
+      {
+        "command": "zovoHashiview.enterKey",
+        "title": "Enter a key",
+        "category": "Zovo Pro"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "zovoHashiview.zovoTitle.auditHashiConfig",
+          "when": "activeCustomEditorId == 'zovo-hashiview.viewer' && config.zovoHashiview.showProTools",
+          "group": "zovoPro@1"
+        },
+        {
+          "command": "zovoHashiview.zovoTitle.diffHashiConfigs",
+          "when": "activeCustomEditorId == 'zovo-hashiview.viewer' && config.zovoHashiview.showProTools",
+          "group": "zovoPro@2"
+        },
+        {
+          "command": "zovoHashiview.zovoTitle.exportHashiInventory",
+          "when": "activeCustomEditorId == 'zovo-hashiview.viewer' && config.zovoHashiview.showProTools",
+          "group": "zovoPro@3"
+        }
+      ],
+      "explorer/context": [
+        {
+          "command": "zovoHashiview.openWith",
+          "when": "resourceFilename =~ /^(.+\\.nomad(\\.hcl)?|.*(vault|consul|policy).*\\.hcl)$/i && !explorerResourceIsFolder",
+          "group": "navigation@9"
+        },
+        {
+          "command": "zovoHashiview.zovoPro.auditHashiConfig",
+          "when": "resourceFilename =~ /^(.+\\.nomad(\\.hcl)?|.*(vault|consul|policy).*\\.hcl)$/i && !explorerResourceIsFolder && config.zovoHashiview.showProTools",
+          "group": "zovoPro@1"
+        },
+        {
+          "command": "zovoHashiview.zovoPro.diffHashiConfigs",
+          "when": "resourceFilename =~ /^(.+\\.nomad(\\.hcl)?|.*(vault|consul|policy).*\\.hcl)$/i && !explorerResourceIsFolder && config.zovoHashiview.showProTools",
+          "group": "zovoPro@2"
+        },
+        {
+          "command": "zovoHashiview.zovoPro.exportHashiInventory",
+          "when": "resourceFilename =~ /^(.+\\.nomad(\\.hcl)?|.*(vault|consul|policy).*\\.hcl)$/i && !explorerResourceIsFolder && config.zovoHashiview.showProTools",
+          "group": "zovoPro@3"
+        }
+      ],
+      "commandPalette": [
+        {
+          "command": "zovoHashiview.auditHashiConfig",
+          "when": "config.zovoHashiview.showProTools"
+        },
+        {
+          "command": "zovoHashiview.diffHashiConfigs",
+          "when": "config.zovoHashiview.showProTools"
+        },
+        {
+          "command": "zovoHashiview.exportHashiInventory",
+          "when": "config.zovoHashiview.showProTools"
+        },
+        {
+          "command": "zovoHashiview.zovoPro.auditHashiConfig",
+          "when": "false"
+        },
+        {
+          "command": "zovoHashiview.zovoPro.diffHashiConfigs",
+          "when": "false"
+        },
+        {
+          "command": "zovoHashiview.zovoPro.exportHashiInventory",
+          "when": "false"
+        },
+        {
+          "command": "zovoHashiview.zovoTitle.auditHashiConfig",
+          "when": "false"
+        },
+        {
+          "command": "zovoHashiview.zovoTitle.diffHashiConfigs",
+          "when": "false"
+        },
+        {
+          "command": "zovoHashiview.zovoTitle.exportHashiInventory",
+          "when": "false"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Vault, Consul & Nomad Viewer",
+      "properties": {
+        "zovoHashiview.maxFileMB": {
+          "type": "number",
+          "default": 16,
+          "minimum": 1,
+          "maximum": 128,
+          "description": "HashiCorp HCL files up to this size open in Vault, Consul & Nomad Viewer."
+        },
+        "zovoHashiview.pageSize": {
+          "type": "number",
+          "default": 100,
+          "minimum": 20,
+          "maximum": 500,
+          "description": "Parsed jobs, tasks, ACL paths, services and findings shown on one page."
+        },
+        "zovoHashiview.showProTools": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the Zovo Pro tools (security audit, config diff and inventory export) in the Command Palette, the Explorer menu, the editor title menu and the viewer toolbar. Everything free stays visible."
+        },
+        "zovoHashiview.askForRating": {
+          "type": "boolean",
+          "default": true,
+          "description": "Ask once for a store rating after 3 HashiCorp HCL files open without an error across 2 days. Choosing No thanks never asks again. Nothing is sent anywhere."
+        },
+        "zovoHashiview.showSupportLinks": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the small Rate, More free tools and Zovo Pro links at the bottom of the viewer. Nothing is sent anywhere."
+        },
+        "zovo.hashiview.trial.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the 7-day Zovo Pro trial button in the Pro panel."
+        }
+      }
+    },
+    "walkthroughs": [
+      {
+        "id": "zovoHashiview.start",
+        "title": "Get started with Vault, Consul & Nomad Viewer",
+        "description": "Inspect Nomad jobs, Vault server/ACL policies and Consul service/Connect HCL files offline in VS Code.",
+        "steps": [
+          {
+            "id": "open",
+            "title": "Open a Nomad, Vault or Consul HCL file",
+            "description": "Click any *.nomad, *.nomad.hcl, vault.hcl, consul.hcl or policy.hcl file in the Explorer, or run Open in Vault, Consul & Nomad Viewer.\n[Open the sample Nomad job](command:zovoHashiview.openSample)",
+            "media": {
+              "image": "images/screenshot.png",
+              "altText": "A Nomad job HCL file open in the viewer showing job/group/task topology, Vault ACL capabilities, Consul Connect status and TLS hygiene findings."
+            },
+            "completionEvents": [
+              "onCommand:zovoHashiview.openSample"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node scripts/test.js",
+    "package": "npx -y @vscode/vsce@3 package --no-dependencies"
+  },
+  "sponsor": {
+    "url": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=679878"
+  }
+}
